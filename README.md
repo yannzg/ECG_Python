@@ -6,10 +6,10 @@ The code covers various topics (not exhaustive) in applied math, numerical analy
 
 ## What's covered in the repo
 
-- **Linear Algebra**: Matrix operations, matrix inversion
-- **Probability & Statistics**: Discrete and continuous distributions, estimation theory, correlation analysis
-- **Numerical Analysis**: Root finding, differential equations, numerical integration
-- **Graph Theory**: Connectivity, Eulerian graphs, adjacency matrices
-- **Algorithms**: Scheduling, dynamic programming, optimization
-- **Simulations**: random walks, statistical simulations, balls drawing 
+- **Linear Algebra**: matrix operations, matrix inversion
+- **Probability & Statistics**: discrete and continuous distributions, estimation theory, correlation analysis
+- **Numerical Analysis**: root finding, differential equations, numerical integration
+- **Graph Theory**: connectivity, Eulerian graphs, adjacency matrices
+- **Algorithms**: scheduling, dynamic programming, optimization
+- **Simulations**: Random walks, statistical simulations, balls drawing 
 
